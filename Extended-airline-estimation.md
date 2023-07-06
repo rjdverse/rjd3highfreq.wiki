@@ -24,7 +24,7 @@ library(rjd3toolkit)
 
 FR_Calendar <- national_calendar(list(
   fixed_day(5,8),
-  fixed_day(7, 21),
+  fixed_day(7, 14),
   special_day('NEWYEAR'),
   special_day('CHRISTMAS'),
   special_day('CHRISTMAS', 1),
